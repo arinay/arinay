@@ -11,7 +11,7 @@ Lenguajes y desarrollo web
 Plataformas y herramientas
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=moodle,git,github,vscode,idea" />
+  <img src="https://skillicons.dev/icons?i=moodle,git,github,vscode" />
 </p>
 
 Otras herramientas
