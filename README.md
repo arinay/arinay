@@ -1,5 +1,6 @@
 ## Hola, soy Yanira Betancor 👋
 💻 Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
+
 📚 Trabajo con plataformas Moodle y desarrollo herramientas para la gestión y automatización.
 
 🛠️ Tecnologías y herramientas
