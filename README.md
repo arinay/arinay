@@ -5,3 +5,19 @@
      width="15"
      alt="LibreOffice Calc">
 Excel: nivel avanzado. Desarrollo de herramientas de gestión, automatización mediante macros, fórmulas complejas, tablas estructuradas, cálculos y gráficos.
+
+🛠️ Tecnologías y herramientas
+
+Lenguajes y desarrollo web
+
+<p align="left">   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,java,php,mysql" /> </p>
+
+Plataformas y herramientas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=moodle,git,github,vscode,idea" />
+</p>
+
+Otras herramientas
+
+Excel: gestión de datos, fórmulas, gráficos y automatización mediante macros.
