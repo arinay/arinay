@@ -3,6 +3,8 @@
 
 📚 Trabajo con plataformas Moodle y desarrollo herramientas para la gestión y automatización.
 
+🚀 Interesada en desarrollo web, bases de datos, e-learning y automatización de procesos.
+
 🛠️ Tecnologías y herramientas
 
 Lenguajes y desarrollo web
