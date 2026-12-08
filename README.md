@@ -1,9 +1,10 @@
 ## Hola me llamo Yanira 👋
 - 🔭 Actualmente trabajo con plataformas moodle
 - 🌱 Estoy estudiando Ciclo Superior de Desarrollo de Aplicaciones Multiplataforma
-- <img src="https://skillicons.dev/icons?i=excel" 
-     width="25" 
-     alt="Excel"> Excel: nivel intermdio-avanzado
+- <img src="https://cdn.simpleicons.org/microsoftexcel/217346"
+     width="25"
+     alt="Microsoft Excel">
+Excel: nivel avanzado. Desarrollo de herramientas de gestión, automatización mediante macros, fórmulas complejas, tablas estructuradas, cálculos y gráficos.
 
 
 
