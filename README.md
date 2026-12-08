@@ -5,9 +5,9 @@
      width="25"
      alt="Microsoft Excel">
 Excel: nivel avanzado. Desarrollo de herramientas de gestión, automatización mediante macros, fórmulas complejas, tablas estructuradas, cálculos y gráficos.
+https://github.com/LibreOffice/help/blob/02faeab6e7b014ca97a8c452e829af4522dadfc8/source/media/navigation/libo-calc.svg
 
-
-
+libreofficecalc
 
 Here are some ideas to get you started:
 
