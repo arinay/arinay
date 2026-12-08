@@ -1,6 +1,6 @@
 ## Hola me llamo Yanira 👋
-
-
+- 🔭 Actualmente trabajo con plataformas moodle
+- 🌱 Estoy estudiando Ciclo Superior de Desarrollo de Aplicaciones Multiplataforma
 **arinay/arinay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
