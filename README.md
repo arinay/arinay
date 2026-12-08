@@ -1,6 +1,6 @@
-## Hola me llamo Yanira 👋
-- 🔭 Actualmente trabajo con plataformas moodle
-- 🌱 Estoy estudiando Ciclo Superior de Desarrollo de Aplicaciones Multiplataforma
+## Hola, soy Yanira Betancor 👋
+💻 Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
+📚 Trabajo con plataformas Moodle y desarrollo herramientas para la gestión y automatización.
 
 🛠️ Tecnologías y herramientas
 
