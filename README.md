@@ -3,11 +3,9 @@
 
 📚 Trabajo con plataformas Moodle y desarrollo herramientas para la gestión y automatización.
 
-🚀 Interesada en desarrollo web, bases de datos, e-learning y automatización de procesos.
+🚀 Actualmente ampliando mis conocimientos en desarrollo web, bases de datos y automatización de procesos.
 
 🛠️ Tecnologías y herramientas
-
-Lenguajes y desarrollo web
 
 <p align="left">   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,java,php,mysql" /> </p>
 
